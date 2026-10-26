@@ -1,10 +1,14 @@
-# The Unsteady Return of Command-Following: Recovery and Instability of Bedside Motor Command-Following After Acute Brain Injury
+# The Unsteady Return of Bedside Motor Command-Following After Acute Brain Injury
 
 Gorenshtein A, Adiniaev Y, Omar M, Barash Y, Klang E, Daniel O. BRIDGE GenAI Lab, Beth Israel Deaconess Medical Center, Boston, MA, USA.
 
 Background/Objective: Following a verbal command marks the boundary between the unresponsive states and the recovery of consciousness, and the bedside motor examination that records it guides prognostication after acute brain injury. Its timing across phenotypes, its stability once it appears, and its dependence on sedation are uncharacterized at scale.
 
 Conclusions: After acute brain injury, overt bedside command-following returns early but unsteadily, with phenotype-dependent timing, frequent threshold fluctuation, and a strong dependence on sedation depth. A single charted observation of overt command-following is an unreliable index of the underlying state, supporting serial, sedation-aware assessment; it does not capture covert consciousness.
+
+Published in **Neurocritical Care (2026)**: [https://doi.org/10.1007/s12028-026-02624-x](https://doi.org/10.1007/s12028-026-02624-x).
+
+[Alon Gorenshtein’s neurocritical care research](https://alon-gorenshtein.github.io/research/neurocritical-care/) · [Publication record and citations](https://alon-gorenshtein.github.io/publications/#command-following)
 
 ## Data
 
@@ -27,7 +31,7 @@ Raw data are **not** included in this repository and cannot be redistributed und
 
 ## Citation
 
-Gorenshtein A, Adiniaev Y, Omar M, Barash Y, Klang E, Daniel O. The Unsteady Return of Command-Following: Recovery and Instability of Bedside Motor Command-Following After Acute Brain Injury. 2026.
+Gorenshtein A, Adiniaev Y, Omar M, Barash Y, Klang E, Daniel O. The Unsteady Return of Bedside Motor Command-Following After Acute Brain Injury. Neurocritical Care. 2026. doi:10.1007/s12028-026-02624-x.
 
 ## License
 
